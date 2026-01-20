@@ -11,6 +11,7 @@ import { ALL_CATEGORIES_QUERY } from "@/sanity/queries/categories";
 import { FeaturedCarousel } from "@/components/FeaturedCarousel";
 import { CategoryTiles } from "@/components/CategoryTiles";
 import { FeaturedCarouselSkeleton } from "@/components/featuredCarouselSkeleton";
+import { ProductSection } from "@/components/ProductSection";
 
 interface PageProps {
   searchParams: Promise<{
@@ -113,6 +114,14 @@ export default async function Home({ searchParams }: PageProps) {
 
       {/* products section
        */}
+
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+        <ProductSection
+          categories={categories}
+          products={products}
+          searchQuery={searchQuery}
+        />
+      </div>
     </div>
   );
 }
