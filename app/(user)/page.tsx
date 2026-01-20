@@ -9,6 +9,8 @@ import {
 } from "@/sanity/queries/products";
 import { ALL_CATEGORIES_QUERY } from "@/sanity/queries/categories";
 import { FeaturedCarousel } from "@/components/FeaturedCarousel";
+import { CategoryTiles } from "@/components/CategoryTiles";
+import { FeaturedCarouselSkeleton } from "@/components/featuredCarouselSkeleton";
 
 interface PageProps {
   searchParams: Promise<{
@@ -79,12 +81,35 @@ export default async function Home({ searchParams }: PageProps) {
   return (
     <div>
       {/* featured products carousel */}
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense
+        fallback={
+          <div>
+            <FeaturedCarouselSkeleton />
+          </div>
+        }
+      >
         <FeaturedCarousel products={products} />
       </Suspense>
-      {/* Page Banner */}
 
-      {/* Category Tiles */}
+      {/* Page Banner */}
+      <div className="border-b border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-950">
+        <div className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
+          <h1 className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+            Shop {categorySlug ? categorySlug : "All Products"}
+          </h1>
+          <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
+            Premium furniture for your home
+          </p>
+        </div>
+
+        {/* Category Tiles - Full width */}
+        <div className="mt-6">
+          <CategoryTiles
+            categories={categories}
+            activeCategory={categorySlug || undefined}
+          />
+        </div>
+      </div>
 
       {/* products section
        */}
