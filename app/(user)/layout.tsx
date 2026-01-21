@@ -1,17 +1,22 @@
-import { ModeToggle } from "@/components/ToggleDarkMode";
+import { Header } from "@/components/layout/Header";
 import { CartStoreProvider } from "@/lib/store/cart-store-provider";
+import { ChatStoreProvider } from "@/lib/store/chat-store-provider";
 import { SanityLive } from "@/sanity/lib/live";
 import { ClerkProvider } from "@clerk/nextjs";
-import React, { ReactNode } from "react";
+import { ReactNode } from "react";
+import { Toaster } from "sonner";
 
 const layout = ({ children }: { children: ReactNode }) => {
   return (
     <ClerkProvider>
       <CartStoreProvider>
-        <main className="relative">
-          <ModeToggle />
-          {children}
-        </main>
+        <ChatStoreProvider>
+          <main>
+            <Header />
+            {children}
+          </main>
+          <Toaster position="bottom-center" />
+        </ChatStoreProvider>
         <SanityLive />
       </CartStoreProvider>
     </ClerkProvider>
