@@ -1,3 +1,4 @@
+import { CartSheet } from "@/components/CartSheet";
 import { Header } from "@/components/layout/Header";
 import { CartStoreProvider } from "@/lib/store/cart-store-provider";
 import { ChatStoreProvider } from "@/lib/store/chat-store-provider";
@@ -11,10 +12,9 @@ const layout = ({ children }: { children: ReactNode }) => {
     <ClerkProvider>
       <CartStoreProvider>
         <ChatStoreProvider>
-          <main>
-            <Header />
-            {children}
-          </main>
+          <Header />
+          <main>{children}</main>
+          <CartSheet />
           <Toaster position="bottom-center" />
         </ChatStoreProvider>
         <SanityLive />
