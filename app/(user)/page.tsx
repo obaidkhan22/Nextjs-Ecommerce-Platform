@@ -10,7 +10,7 @@ import {
 import { ALL_CATEGORIES_QUERY } from "@/sanity/queries/categories";
 import { FeaturedCarousel } from "@/components/FeaturedCarousel";
 import { CategoryTiles } from "@/components/CategoryTiles";
-import { FeaturedCarouselSkeleton } from "@/components/featuredCarouselSkeleton";
+import { FeaturedCarouselSkeleton } from "@/components/skeletons/featuredCarouselSkeleton";
 import { ProductSection } from "@/components/ProductSection";
 
 interface PageProps {

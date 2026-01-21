@@ -1,6 +1,6 @@
-import { CategoryTilesSkeleton } from "@/components/CategoryTilesSkeleton";
-import { ProductFiltersSkeleton } from "@/components/ProductFiltersSkeleton";
-import { ProductGridSkeleton } from "@/components/ProductGridSkeleton";
+import { CategoryTilesSkeleton } from "@/components/skeletons/CategoryTilesSkeleton";
+import { ProductFiltersSkeleton } from "@/components/skeletons/ProductFiltersSkeleton";
+import { ProductGridSkeleton } from "@/components/skeletons/ProductGridSkeleton";
 import { Skeleton } from "@/components/ui/skeleton";
 
 export default function HomeLoading() {
