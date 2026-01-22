@@ -16,6 +16,6 @@ export {
   useOrderSearchFilter,
   useDebouncedValue,
 } from "./AdminSearch";
-// export { ImageUploader } from "./ImageUploader";
-// export { DeleteButton } from "./DeleteButton";
+export { ImageUploader } from "./ImageUploader";
+export { DeleteButton } from "./DeleteButton";
 export { OrderTableHeader, ProductTableHeader } from "./Table-Headers";
