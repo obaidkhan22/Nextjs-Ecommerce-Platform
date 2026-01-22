@@ -7,8 +7,8 @@ export { PriceInput } from "./PriceInput";
 export { FeaturedToggle } from "./FeaturedToggle";
 export { ProductRow, ProductRowSkeleton } from "./ProductRow";
 export { OrderRow, OrderRowSkeleton } from "./OrderRow";
-// export { StatusSelect } from "./StatusSelect";
-// export { AddressEditor } from "./AddressEditor";
+export { StatusSelect } from "./StatusSelect";
+export { AddressEditor } from "./AddressEditor";
 export { PublishButton, RevertButton } from "./PublishButton";
 export {
   AdminSearch,

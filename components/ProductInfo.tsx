@@ -51,7 +51,7 @@ export function ProductInfo({ product }: ProductInfoProps) {
           image={imageUrl ?? undefined}
           stock={product.stock ?? 0}
         />
-        <AskAISimilarButton productName={product.name ?? "this product"} />
+
       </div>
 
       {/* Metadata */}

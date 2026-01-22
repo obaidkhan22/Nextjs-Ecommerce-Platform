@@ -21,7 +21,7 @@ export default async function OrdersPage() {
     query: ORDERS_BY_USER_QUERY,
     params: { clerkUserId: userId ?? "" },
   });
-  console.log(orders);
+
   if (orders.length === 0) {
     return (
       <div className="mx-auto max-w-2xl px-4 py-16 sm:px-6 lg:px-8">
@@ -48,11 +48,11 @@ export default async function OrdersPage() {
       </div>
 
       <div className="space-y-4">
-        {orders.map((order: any) => {
+        {orders.map((order:any) => {
           const status = getOrderStatus(order.status);
           const StatusIcon = status.icon;
           const images = (order.itemImages ?? []).filter(
-            (url: any): url is string => url !== null,
+            (url:any): url is string => url !== null,
           );
 
           return (
